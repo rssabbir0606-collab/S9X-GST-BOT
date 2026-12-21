@@ -1,0 +1,17 @@
+services:
+  - type: worker
+    name: bcf-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: DEFAULT_NAME
+        value: Sabbir
+      - key: DEFAULT_REGION
+        value: BD
+      - key: MAX_COUNT
+        value: "50"
